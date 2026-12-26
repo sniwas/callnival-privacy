@@ -1,6 +1,6 @@
 # Callnival privacy policy
 
-Last updated: 25 December 2026
+Last updated: 26 December 2026
 
 Callnival is a phone app for Android made by SNS EMPORIUM. This page explains what it does with your information.
 
@@ -14,12 +14,13 @@ Callnival is a phone app for Android made by SNS EMPORIUM. This page explains wh
 | Call history (read and write) | To show your past calls, group them by person, count your talk time, and delete a call when you ask. |
 | Contacts (read) | To show names and photos, search, and call people. |
 | Phone status and SIM cards | To show which SIM a call uses and let you choose one. |
+| A photo, only when you pick one | To use it as a call background. The app keeps a smaller copy. |
 | Notifications and full-screen alerts | To show incoming calls and calls in progress. |
-| A recordings folder, only if you choose one | To play the call recordings already saved in that folder. Callnival does not record calls. |
+| Audio files, only if you allow it, or a folder you choose | To find and play call recordings that your phone has already saved. Callnival does not record calls. |
 
 ## What stays on your phone
 
-The app keeps its own copy of up to 800 calls, its recycle bin, your calling card choices, favourites, speed dial and blocked numbers. All of this is stored only on your phone, inside the app. It is not included in Android backups.
+The app keeps its own copy of up to 800 calls, its recycle bin, your calling card choices, groups, favourites, speed dial and blocked numbers. All of this is stored only on your phone, inside the app. It is not included in Android backups.
 
 ## Sharing
 
